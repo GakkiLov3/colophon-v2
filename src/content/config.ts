@@ -1,48 +1,48 @@
-import { defineCollection, z } from "astro:content";
+import { defineCollection, z } from "astro:content"
 
-/**
- * 内容约定（Colophon 全系统唯一不可变契约）：
- *   posts     title, published, description, tags, cover
- *   projects  title, cover, link, description, order
- *   正文一律 Markdown，frontmatter 字段名不能改。
- */
+const work = defineCollection({
+  type: "content",
+  schema: z.object({
+    company: z.string(),
+    role: z.string(),
+    dateStart: z.coerce.date(),
+    dateEnd: z.union([z.coerce.date(), z.string()]),
+  }),
+})
 
-const postsCollection = defineCollection({
-	schema: z.object({
-		title: z.string(),
-		published: z.date(),
-		updated: z.date().optional(),
-		draft: z.boolean().optional().default(false),
-		description: z.string().optional().default(""),
-		cover: z.string().optional().default(""),
-		tags: z.array(z.string()).optional().default([]),
-		category: z.string().optional().nullable().default(""),
-		lang: z.string().optional().default(""),
+const blog = defineCollection({
+  type: "content",
+  schema: z.object({
+    title: z.string(),
+    description: z.string().default(""),
+    published: z.coerce.date(),
+    tags: z.array(z.string()).default([]),
+    cover: z.string().default(""),
+    draft: z.boolean().optional(),
+  }),
+})
 
-		/* For internal use */
-		prevTitle: z.string().default(""),
-		prevSlug: z.string().default(""),
-		nextTitle: z.string().default(""),
-		nextSlug: z.string().default(""),
-	}),
-});
+const projects = defineCollection({
+  type: "content",
+  schema: z.object({
+    title: z.string(),
+    description: z.string().default(""),
+    published: z.coerce.date(),
+    tags: z.array(z.string()).default([]),
+    cover: z.string().default(""),
+    link: z.string().optional(),
+    order: z.number().default(0),
+    draft: z.boolean().optional(),
+    repoUrl: z.string().optional(),
+  }),
+})
 
-const projectsCollection = defineCollection({
-	schema: z.object({
-		title: z.string(),
-		cover: z.string().optional().default(""),
-		link: z.string().optional().default(""),
-		description: z.string().optional().default(""),
-		order: z.number().optional().default(0),
-	}),
-});
+const legal = defineCollection({
+  type: "content",
+  schema: z.object({
+    title: z.string(),
+    date: z.coerce.date(),
+  }),
+})
 
-const specCollection = defineCollection({
-	schema: z.object({}),
-});
-
-export const collections = {
-	posts: postsCollection,
-	projects: projectsCollection,
-	spec: specCollection,
-};
+export const collections = { work, blog, projects, legal }

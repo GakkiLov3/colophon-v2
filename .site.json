@@ -1,15 +1,16 @@
 {
-  "id": "fuwari",
-  "name": "Fuwari",
-  "demo": "https://fuwari.vercel.app",
+  "id": "sphere",
+  "name": "Astro Sphere",
+  "demo": "https://astro-sphere-demo.vercel.app",
   "build": {
-    "packageManager": "pnpm",
-    "node": "22",
-    "command": "pnpm build",
-    "output": "dist"
+    "packageManager": "npm",
+    "node": "20",
+    "command": "npm run build",
+    "output": "dist",
+    "rewriteBase": true
   },
   "content": {
-    "posts": "src/content/posts",
+    "posts": "src/content/blog",
     "projects": "src/content/projects",
     "profile": "src/data/profile.json"
   },
@@ -27,12 +28,5 @@
     "description",
     "order"
   ],
-  "options": [
-    {
-      "key": "themeColorHue",
-      "label": "主题色",
-      "type": "number",
-      "default": 250
-    }
-  ]
+  "options": []
 }
