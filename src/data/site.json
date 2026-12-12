@@ -2,14 +2,14 @@
   "themeColorHue": 250,
   "lang": "zh_CN",
   "features": {
-    "rss": false,
-    "katex": false,
-    "robots": false
+    "rss": true,
+    "katex": true,
+    "robots": true
   },
   "postsPerPage": 2,
   "verification": {
-    "google": "gtest123",
-    "bing": "btest456"
+    "google": "",
+    "bing": ""
   },
   "analytics": {
     "id": "demo",
