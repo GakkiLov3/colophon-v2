@@ -1,5 +1,5 @@
 {
-  "themeColorHue": 250,
+  "themeColorHue": 210,
   "lang": "zh_CN",
   "features": {
     "rss": true,
@@ -13,7 +13,7 @@
   },
   "analytics": {
     "id": "demo",
-    "showOnSite": false
+    "showOnSite": true
   },
   "identity": {
     "logo": "/uploads/mxk3vplt-5mqll.png",
