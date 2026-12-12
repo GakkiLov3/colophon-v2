@@ -16,4 +16,4 @@ cover: ""
 
 > 你不用会写 Markdown 也能排版。
 
-![](/uploads/mxk3jec2-0naep.png)
+![](/uploads/mxk3vplt-5mqll.png)
