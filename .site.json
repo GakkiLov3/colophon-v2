@@ -1,16 +1,16 @@
 {
-	"id": "sphere",
-	"name": "Astro Sphere",
-	"demo": "https://astro-sphere-demo.vercel.app",
+	"id": "cactus",
+	"name": "Astro Cactus",
+	"demo": "",
 	"build": {
-		"packageManager": "npm",
-		"node": "20",
-		"command": "npm run build",
+		"packageManager": "pnpm",
+		"node": "24",
+		"command": "pnpm build",
 		"output": "dist",
 		"rewriteBase": true
 	},
 	"content": {
-		"posts": "src/content/blog",
+		"posts": "src/content/posts",
 		"projects": "src/content/projects",
 		"profile": "src/data/profile.json"
 	},
@@ -58,18 +58,18 @@
 			"labelEn": "Home"
 		},
 		{
-			"path": "/work",
-			"label": "作品",
-			"labelEn": "Work"
+			"path": "/about/",
+			"label": "关于",
+			"labelEn": "About"
 		},
 		{
-			"path": "/blog",
+			"path": "/posts/",
 			"label": "文章",
 			"labelEn": "Blog"
 		},
 		{
-			"path": "/projects",
-			"label": "项目",
+			"path": "/projects/",
+			"label": "作品",
 			"labelEn": "Projects"
 		}
 	]
