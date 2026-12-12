@@ -3,13 +3,13 @@
   "lang": "zh_CN",
   "features": {
     "rss": true,
-    "katex": true,
-    "robots": true
+    "katex": false,
+    "robots": false
   },
   "postsPerPage": 2,
   "verification": {
-    "google": "",
-    "bing": ""
+    "google": "gtest123",
+    "bing": "btest456"
   },
   "analytics": {
     "id": "demo",
