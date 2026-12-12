@@ -1,13 +1,12 @@
 {
-	"id": "cactus",
-	"name": "Astro Cactus",
-	"demo": "",
+	"id": "fuwari",
+	"name": "Fuwari",
+	"demo": "https://fuwari.vercel.app",
 	"build": {
 		"packageManager": "pnpm",
-		"node": "24",
+		"node": "22",
 		"command": "pnpm build",
-		"output": "dist",
-		"rewriteBase": true
+		"output": "dist"
 	},
 	"content": {
 		"posts": "src/content/posts",
@@ -29,26 +28,49 @@
 		"order"
 	],
 	"languages": [
-		"zh_CN"
+		"zh_CN",
+		"zh_TW",
+		"en",
+		"ko"
 	],
 	"options": [
 		{
-			"key": "analytics.id",
-			"label": "GoatCounter 站点代码",
-			"labelEn": "GoatCounter site code",
-			"type": "string",
-			"default": "",
-			"group": "features",
-			"hint": "在 goatcounter.com 注册后得到；留空就不统计。",
-			"hintEn": "The code from goatcounter.com. Empty means no counting."
+			"key": "themeColorHue",
+			"label": "主题色",
+			"labelEn": "Accent colour",
+			"type": "number",
+			"default": 250,
+			"min": 0,
+			"max": 360,
+			"group": "look"
 		},
 		{
-			"key": "analytics.showOnSite",
-			"label": "在文章页显示阅读数",
-			"labelEn": "Show view counts on posts",
+			"key": "postsPerPage",
+			"label": "每页文章数",
+			"labelEn": "Posts per page",
+			"type": "number",
+			"default": 8,
+			"min": 1,
+			"max": 50,
+			"group": "content"
+		},
+		{
+			"key": "features.rss",
+			"label": "RSS 订阅",
+			"labelEn": "RSS feed",
 			"type": "boolean",
-			"default": false,
+			"default": true,
 			"group": "features"
+		},
+		{
+			"key": "features.katex",
+			"label": "数学公式（KaTeX）",
+			"labelEn": "Maths (KaTeX)",
+			"type": "boolean",
+			"default": true,
+			"group": "features",
+			"hint": "关掉后构建更快，但文章里的 $公式$ 不会再排版。",
+			"hintEn": "Turning it off builds faster, but $math$ will not typeset."
 		}
 	],
 	"routes": [
@@ -58,19 +80,19 @@
 			"labelEn": "Home"
 		},
 		{
-			"path": "/about/",
-			"label": "关于",
-			"labelEn": "About"
-		},
-		{
-			"path": "/posts/",
-			"label": "文章",
-			"labelEn": "Blog"
+			"path": "/archive/",
+			"label": "归档",
+			"labelEn": "Archive"
 		},
 		{
 			"path": "/projects/",
 			"label": "作品",
 			"labelEn": "Projects"
+		},
+		{
+			"path": "/about/",
+			"label": "关于",
+			"labelEn": "About"
 		}
 	]
 }

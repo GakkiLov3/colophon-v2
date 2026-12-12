@@ -6,14 +6,14 @@
     "katex": true,
     "robots": true
   },
-  "analytics": {
-    "id": "demo",
-    "showOnSite": true
-  },
   "postsPerPage": 2,
   "verification": {
     "google": "",
     "bing": ""
+  },
+  "analytics": {
+    "id": "demo",
+    "showOnSite": true
   },
   "identity": {
     "logo": "/uploads/mxk3vplt-5mqll.png",
