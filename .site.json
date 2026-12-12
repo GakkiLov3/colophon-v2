@@ -1,15 +1,16 @@
 {
-	"id": "fuwari",
-	"name": "Fuwari",
-	"demo": "https://fuwari.vercel.app",
+	"id": "sphere",
+	"name": "Astro Sphere",
+	"demo": "https://astro-sphere-demo.vercel.app",
 	"build": {
-		"packageManager": "pnpm",
-		"node": "22",
-		"command": "pnpm build",
-		"output": "dist"
+		"packageManager": "npm",
+		"node": "20",
+		"command": "npm run build",
+		"output": "dist",
+		"rewriteBase": true
 	},
 	"content": {
-		"posts": "src/content/posts",
+		"posts": "src/content/blog",
 		"projects": "src/content/projects",
 		"profile": "src/data/profile.json"
 	},
@@ -29,50 +30,9 @@
 	],
 	"languages": [
 		"zh_CN",
-		"zh_TW",
-		"en",
-		"ko"
+		"en"
 	],
-	"options": [
-		{
-			"key": "themeColorHue",
-			"label": "主题色",
-			"labelEn": "Accent colour",
-			"type": "number",
-			"default": 250,
-			"min": 0,
-			"max": 360,
-			"group": "look"
-		},
-		{
-			"key": "postsPerPage",
-			"label": "每页文章数",
-			"labelEn": "Posts per page",
-			"type": "number",
-			"default": 8,
-			"min": 1,
-			"max": 50,
-			"group": "content"
-		},
-		{
-			"key": "features.rss",
-			"label": "RSS 订阅",
-			"labelEn": "RSS feed",
-			"type": "boolean",
-			"default": true,
-			"group": "features"
-		},
-		{
-			"key": "features.katex",
-			"label": "数学公式（KaTeX）",
-			"labelEn": "Maths (KaTeX)",
-			"type": "boolean",
-			"default": true,
-			"group": "features",
-			"hint": "关掉后构建更快，但文章里的 $公式$ 不会再排版。",
-			"hintEn": "Turning it off builds faster, but $math$ will not typeset."
-		}
-	],
+	"options": [],
 	"routes": [
 		{
 			"path": "/",
@@ -80,19 +40,19 @@
 			"labelEn": "Home"
 		},
 		{
-			"path": "/archive/",
-			"label": "归档",
-			"labelEn": "Archive"
-		},
-		{
-			"path": "/projects/",
+			"path": "/work",
 			"label": "作品",
-			"labelEn": "Projects"
+			"labelEn": "Work"
 		},
 		{
-			"path": "/about/",
-			"label": "关于",
-			"labelEn": "About"
+			"path": "/blog",
+			"label": "文章",
+			"labelEn": "Blog"
+		},
+		{
+			"path": "/projects",
+			"label": "项目",
+			"labelEn": "Projects"
 		}
 	]
 }

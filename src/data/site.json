@@ -1,16 +1,5 @@
 {
   "themeColorHue": 240,
-  "lang": "zh_CN",
-  "features": {
-    "rss": true,
-    "katex": true,
-    "robots": true
-  },
-  "postsPerPage": 2,
-  "verification": {
-    "google": "",
-    "bing": ""
-  },
   "analytics": {
     "id": "demo",
     "showOnSite": true
@@ -19,5 +8,16 @@
     "logo": "/uploads/mxk3vplt-5mqll.png",
     "favicon": "/uploads/mxk3vplt-5mqll.png",
     "footer": "© 2026 测试页脚"
-  }
+  },
+  "verification": {
+    "google": "",
+    "bing": ""
+  },
+  "features": {
+    "rss": true,
+    "katex": true,
+    "robots": true
+  },
+  "lang": "zh_CN",
+  "postsPerPage": 2
 }
