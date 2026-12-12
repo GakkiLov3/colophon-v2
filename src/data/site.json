@@ -12,8 +12,8 @@
     "bing": ""
   },
   "analytics": {
-    "id": "",
-    "showOnSite": false
+    "id": "demo",
+    "showOnSite": true
   },
   "identity": {
     "footer": "© 2026 测试页脚"
