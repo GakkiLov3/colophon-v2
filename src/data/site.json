@@ -1,9 +1,5 @@
 {
   "themeColorHue": 250,
-  "analytics": {
-    "id": "demo",
-    "showOnSite": true
-  },
   "lang": "zh_CN",
   "features": {
     "rss": false,
@@ -14,6 +10,10 @@
   "verification": {
     "google": "",
     "bing": ""
+  },
+  "analytics": {
+    "id": "demo",
+    "showOnSite": true
   },
   "identity": {
     "footer": "© 2026 测试页脚"
