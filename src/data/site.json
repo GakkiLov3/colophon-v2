@@ -10,14 +10,14 @@
     "footer": "© 2026 测试页脚"
   },
   "verification": {
-    "google": "gtest123",
-    "bing": "btest456"
+    "google": "",
+    "bing": ""
   },
   "features": {
     "rss": true,
     "katex": true,
-    "robots": false
+    "robots": true
   },
-  "lang": "en",
+  "lang": "zh_CN",
   "postsPerPage": 2
 }
