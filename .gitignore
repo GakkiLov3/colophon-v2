@@ -1,6 +1,10 @@
 # build output
 dist/
-.output/
+# multilingual build staging
+.build/
+
+# generated types
+.astro/
 
 # dependencies
 node_modules/
@@ -11,7 +15,6 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
-
 # environment variables
 .env
 .env.production
@@ -19,7 +22,12 @@ pnpm-debug.log*
 # macOS-specific files
 .DS_Store
 
-# misc
-*.pem
-.cache
-.astro
+.vercel
+
+package-lock.json
+bun.lockb
+yarn.lock
+
+# ide
+.idea
+*.iml
