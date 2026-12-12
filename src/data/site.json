@@ -11,6 +11,10 @@
     "google": "",
     "bing": ""
   },
+  "analytics": {
+    "id": "",
+    "showOnSite": false
+  },
   "identity": {
     "footer": "© 2026 测试页脚"
   },
