@@ -4,15 +4,15 @@
   "features": {
     "rss": true,
     "katex": true,
-    "robots": true
+    "robots": false
   },
   "analytics": {
     "id": "demo",
     "showOnSite": true
   },
   "verification": {
-    "google": "",
-    "bing": ""
+    "google": "gtest123",
+    "bing": "btest456"
   },
   "postsPerPage": 2,
   "identity": {
