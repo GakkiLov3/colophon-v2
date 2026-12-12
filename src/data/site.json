@@ -1,14 +1,14 @@
 {
   "themeColorHue": 250,
+  "analytics": {
+    "id": "demo",
+    "showOnSite": true
+  },
   "lang": "zh_CN",
   "features": {
     "rss": false,
     "katex": true,
     "robots": true
-  },
-  "analytics": {
-    "id": "demo",
-    "showOnSite": true
   },
   "postsPerPage": 2,
   "verification": {
@@ -17,11 +17,5 @@
   },
   "identity": {
     "footer": "© 2026 测试页脚"
-  },
-  "menu": [
-    {
-      "label": "关于我",
-      "href": "/about/"
-    }
-  ]
+  }
 }
