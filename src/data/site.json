@@ -2,13 +2,26 @@
   "themeColorHue": 250,
   "lang": "zh_CN",
   "features": {
-    "rss": true,
+    "rss": false,
     "katex": true,
     "robots": true
   },
-  "postsPerPage": 8,
+  "postsPerPage": 2,
   "verification": {
     "google": "",
     "bing": ""
-  }
+  },
+  "identity": {
+    "footer": "© 2026 测试页脚"
+  },
+  "menu": [
+    {
+      "label": "我的归档",
+      "href": "/archive/"
+    },
+    {
+      "label": "关于我",
+      "href": "/about/"
+    }
+  ]
 }
