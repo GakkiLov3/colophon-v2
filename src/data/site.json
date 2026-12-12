@@ -1,5 +1,14 @@
 {
   "themeColorHue": 250,
+  "analytics": {
+    "id": "demo",
+    "showOnSite": true
+  },
+  "identity": {
+    "logo": "/uploads/mxk3vplt-5mqll.png",
+    "favicon": "/uploads/mxk3vplt-5mqll.png",
+    "footer": "© 2026 测试页脚"
+  },
   "lang": "zh_CN",
   "features": {
     "rss": false,
@@ -10,14 +19,5 @@
   "verification": {
     "google": "",
     "bing": ""
-  },
-  "analytics": {
-    "id": "demo",
-    "showOnSite": true
-  },
-  "identity": {
-    "logo": "/uploads/mxk3vplt-5mqll.png",
-    "favicon": "/uploads/mxk3vplt-5mqll.png",
-    "footer": "© 2026 测试页脚"
   }
 }
