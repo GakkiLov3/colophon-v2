@@ -1,18 +1,18 @@
 {
   "themeColorHue": 240,
-  "lang": "en",
+  "lang": "zh_CN",
   "features": {
     "rss": true,
     "katex": true,
-    "robots": false
+    "robots": true
   },
   "analytics": {
     "id": "demo",
     "showOnSite": true
   },
   "verification": {
-    "google": "gtest123",
-    "bing": "btest456"
+    "google": "",
+    "bing": ""
   },
   "postsPerPage": 2,
   "identity": {
